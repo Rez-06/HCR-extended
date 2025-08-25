@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1756148617 source:c:\users\lenovo\desktop\hillclimbracing\new folder\hillclimb\main.c
+	"raylib.h"
+	<math.h>
+	<stdio.h>
+	<stdlib.h>
+	<string.h>
+	<stdbool.h>
+
+1752761737 c:\users\lenovo\desktop\hillclimbracing\new folder\hillclimb\raymath.h
+	<math.h>
+
